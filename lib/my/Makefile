@@ -45,10 +45,10 @@ $(NAME) : $(OBJ)
 all: $(NAME)
 
 clean:
-	rm $(OBJ)
-	rm *~
+	rm -f *~
 
 fclean: clean
-	rm $(OBJ)
+	rm -f $(NAME)
+	rm -f $(OBJ)
 
 re : fclean all
